@@ -308,10 +308,7 @@ async function initCompareChart(){
     ? 'Aggiornato al ' + fmtDate(allDates[allDates.length - 1])
     : 'Nessun dato disponibile';
 
-  // Se non ci sono dati backtest per Antonacci/Faber, mostro una linea piatta a 100
-  // sulle stesse date del bond, chiaramente marcata come placeholder in nota e badge.
-  const antoPlaceholder = antoSeries.length ? antoSeries : allDates.map(d => ({date:d, idx:100}));
-  const faberPlaceholder = faberSeries.length ? faberSeries : allDates.map(d => ({date:d, idx:100}));
+  // Usa esclusivamente dati reali: se una serie è vuota resta vuota, mai inventare NAV a 100.
 
   // Asse a categoria (come nelle altre pagine del repo, niente adapter data richiesto):
   // allineo ogni serie all'unione delle date con null nei buchi.
@@ -323,8 +320,8 @@ async function initCompareChart(){
   const datasets = [
     {label:'Bond Distribuzione', data: alignToLabels(bondSeries), borderColor: LINE_COLORS.bond, backgroundColor:'transparent', tension:.25, pointRadius:2, spanGaps:true},
     {label:'Bond Accumulo', data: alignToLabels(accSeries), borderColor: LINE_COLORS.acc, backgroundColor:'transparent', tension:.25, pointRadius:2, spanGaps:true},
-    {label:'Antonacci (backtest)', data: alignToLabels(antoPlaceholder), borderColor: LINE_COLORS.anto, backgroundColor:'transparent', borderDash:[5,4], tension:.25, pointRadius:0, spanGaps:true},
-    {label:'Faber (backtest)', data: alignToLabels(faberPlaceholder), borderColor: LINE_COLORS.faber, backgroundColor:'transparent', borderDash:[5,4], tension:.25, pointRadius:0, spanGaps:true},
+    {label:'Antonacci (backtest)', data: alignToLabels(antoSeries), borderColor: LINE_COLORS.anto, backgroundColor:'transparent', borderDash:[5,4], tension:.25, pointRadius:0, spanGaps:true},
+    {label:'Faber (backtest)', data: alignToLabels(faberSeries), borderColor: LINE_COLORS.faber, backgroundColor:'transparent', borderDash:[5,4], tension:.25, pointRadius:0, spanGaps:true},
   ];
 
   new Chart(document.getElementById('compareChart'), {
