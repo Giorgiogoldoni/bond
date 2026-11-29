@@ -146,9 +146,7 @@
       </div>
 
       <div class="note-box" id="dataNote">
-        ⚠ Antonacci e Faber sono in attesa del backtest storico (dal 2022) e non hanno ancora dati —
-        vengono mostrate come linee piatte a 100 finché il motore di backtest non è caricato.
-        Bond Distribuzione e Bond Accumulo mostrano invece dati reali live.
+        Le linee live sono aggiornate settimanalmente. Antonacci e Faber sono simulazioni storiche: la data dell'ultimo dato è indicata nelle rispettive schede. Il confronto usa una base 100 e segnala eventuali serie non aggiornate
       </div>
 
       <div class="cards-row" id="kpiRow"></div>
@@ -291,9 +289,7 @@ async function initCompareChart(){
     loadJSON('nav_history_bond.json'),
     loadJSON('nav_history_bond_acc.json'),
   ]);
-  // Antonacci/Faber: nessun backtest ancora caricato -> placeholder null.
-  // Quando esisteranno nav_history_antonacci.json / nav_history_faber.json,
-  // aggiungere qui le stesse due chiamate loadJSON.
+  // Le serie Antonacci/Faber sono backtest storici; non sostituirle con placeholder.
   const antoData = await loadJSON('nav_history_antonacci.json');
   const faberData = await loadJSON('nav_history_faber.json');
 
@@ -327,8 +323,8 @@ async function initCompareChart(){
   const datasets = [
     {label:'Bond Distribuzione', data: alignToLabels(bondSeries), borderColor: LINE_COLORS.bond, backgroundColor:'transparent', tension:.25, pointRadius:2, spanGaps:true},
     {label:'Bond Accumulo', data: alignToLabels(accSeries), borderColor: LINE_COLORS.acc, backgroundColor:'transparent', tension:.25, pointRadius:2, spanGaps:true},
-    {label:'Antonacci (placeholder)', data: alignToLabels(antoPlaceholder), borderColor: LINE_COLORS.anto, backgroundColor:'transparent', borderDash:[5,4], tension:.25, pointRadius:0, spanGaps:true},
-    {label:'Faber (placeholder)', data: alignToLabels(faberPlaceholder), borderColor: LINE_COLORS.faber, backgroundColor:'transparent', borderDash:[5,4], tension:.25, pointRadius:0, spanGaps:true},
+    {label:'Antonacci (backtest)', data: alignToLabels(antoPlaceholder), borderColor: LINE_COLORS.anto, backgroundColor:'transparent', borderDash:[5,4], tension:.25, pointRadius:0, spanGaps:true},
+    {label:'Faber (backtest)', data: alignToLabels(faberPlaceholder), borderColor: LINE_COLORS.faber, backgroundColor:'transparent', borderDash:[5,4], tension:.25, pointRadius:0, spanGaps:true},
   ];
 
   new Chart(document.getElementById('compareChart'), {
