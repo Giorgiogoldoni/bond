@@ -1912,6 +1912,19 @@
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
         },
         {
+          "ticker": "OM3J.MU",
+          "ticker_full": "OM3J.MU",
+          "name": "PIMCO US HY Acc (gettex)",
+          "cat": "HY_USD",
+          "currency": "EUR",
+          "macro_score": 12,
+          "momentum_score": 55,
+          "final_score": 27,
+          "ret_4w": 1.21,
+          "ret_12w": 3.35,
+          "exclusion_reason": "Score insufficiente (max 7 posizioni)"
+        },
+        {
           "ticker": "IEAA",
           "ticker_full": "IEAA.MI",
           "name": "iShares Core EUR Corporate Acc",
@@ -1922,19 +1935,6 @@
           "final_score": 23,
           "ret_4w": 0.83,
           "ret_12w": 0.32,
-          "exclusion_reason": "Score insufficiente (max 7 posizioni)"
-        },
-        {
-          "ticker": "OM3J.MU",
-          "ticker_full": "OM3J.MU",
-          "name": "PIMCO US HY Acc (gettex)",
-          "cat": "HY_USD",
-          "currency": "EUR",
-          "macro_score": 12,
-          "momentum_score": 39,
-          "final_score": 21,
-          "ret_4w": -0.12,
-          "ret_12w": 3.09,
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
         },
         {
@@ -1970,7 +1970,7 @@
         "CORP_IG": 9,
         "CASH": 29
       },
-      "generated_at": "2026-12-01T04:21:57.227367+00:00"
+      "generated_at": "2026-12-01T07:08:34.486446+00:00"
     },
     {
       "date": "2026-11-30",
