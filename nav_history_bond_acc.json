@@ -6903,18 +6903,18 @@
   },
   {
     "date": "2026-12-02",
-    "nav": 101.0085,
+    "nav": 100.9226,
     "xeon": 100.0,
-    "vagf": 98.7777,
-    "xgiu": 101.6537,
+    "vagf": 98.5038,
+    "xgiu": 101.098,
     "prices": {
-      "CSBGU7.MI": 131.06,
-      "CRPA.MI": 5.341,
-      "AGGH.MI": 4.89
+      "CSBGU7.MI": 130.67,
+      "CRPA.MI": 5.317,
+      "OM3J.MU": 6.596
     },
     "bench_px": {
-      "VAGF.MI": 23.44499969482422,
-      "XGIU.MI": 23.051
+      "VAGF.MI": 23.3799991607666,
+      "XGIU.MI": 22.925
     },
     "weights": {
       "XEON.MI": 28,
@@ -6923,11 +6923,11 @@
       "EUNQ.DE": 12,
       "EDMA.DE": 10,
       "CRPA.MI": 9,
-      "AGGH.MI": 9
+      "OM3J.MU": 9
     },
-    "ret_port": 0.0,
+    "ret_port": -0.0851,
     "ret_xeon": 0.0,
-    "ret_vagf": 0.0,
-    "ret_xgiu": 0.0
+    "ret_vagf": -0.2772,
+    "ret_xgiu": -0.5466
   }
 ]
