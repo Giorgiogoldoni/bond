@@ -12,8 +12,8 @@
         "GEO_SHOCK": 37,
         "EUFORIA": 9
       },
-      "rebalance": "REBALANCE",
-      "rebalance_reason": "Deviazione massima 9% su OM3J.MU · OM3J.MU in · AGGH out",
+      "rebalance": "HOLD",
+      "rebalance_reason": "Portafoglio stabile (dev max 0.0%)",
       "portfolio": [
         {
           "ticker": "XEON",
@@ -1221,8 +1221,8 @@
           "risk_factor": 1.1,
           "currency": "EUR",
           "weight": 9,
-          "weight_prev": 0,
-          "weight_delta": 9,
+          "weight_prev": 9,
+          "weight_delta": 0,
           "macro_score": 14,
           "momentum_score": 74,
           "final_score": 35,
@@ -1995,7 +1995,7 @@
         "HY_USD": 9,
         "CASH": 28
       },
-      "generated_at": "2026-12-02T12:07:53.630909+00:00"
+      "generated_at": "2026-12-02T13:59:37.631760+00:00"
     },
     {
       "date": "2026-12-01",
