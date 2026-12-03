@@ -6946,8 +6946,8 @@
       "XGIU.MI": 23.096
     },
     "weights": {
-      "XEON.MI": 28,
-      "IS0F.DE": 17,
+      "XEON.MI": 27,
+      "IS0F.DE": 18,
       "CSBGU7.MI": 15,
       "EUNQ.DE": 12,
       "EDMA.DE": 10,
