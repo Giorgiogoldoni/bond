@@ -1931,6 +1931,19 @@
           "exclusion_reason": "Score insufficiente"
         },
         {
+          "ticker": "OM3J.MU",
+          "ticker_full": "OM3J.MU",
+          "name": "PIMCO US HY Acc (gettex)",
+          "cat": "HY_USD",
+          "currency": "EUR",
+          "macro_score": 10,
+          "momentum_score": 73,
+          "final_score": 32,
+          "ret_4w": 2.36,
+          "ret_12w": 5.21,
+          "exclusion_reason": "Score insufficiente (max 7 posizioni)"
+        },
+        {
           "ticker": "EMLB",
           "ticker_full": "EMLB.MI",
           "name": "PIMCO Adv EM Local Bond Acc",
@@ -1954,19 +1967,6 @@
           "final_score": 27,
           "ret_4w": 0,
           "ret_12w": 0,
-          "exclusion_reason": "Score insufficiente (max 7 posizioni)"
-        },
-        {
-          "ticker": "OM3J.MU",
-          "ticker_full": "OM3J.MU",
-          "name": "PIMCO US HY Acc (gettex)",
-          "cat": "HY_USD",
-          "currency": "EUR",
-          "macro_score": 10,
-          "momentum_score": 55,
-          "final_score": 26,
-          "ret_4w": 1.46,
-          "ret_12w": 4.19,
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
         },
         {
@@ -2002,7 +2002,7 @@
         "CORP_IG": 9,
         "CASH": 27
       },
-      "generated_at": "2026-12-04T15:58:24.333348+00:00"
+      "generated_at": "2026-12-04T18:38:08.661633+00:00"
     },
     {
       "date": "2026-12-03",
