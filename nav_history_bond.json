@@ -7425,36 +7425,36 @@
   },
   {
     "date": "2026-12-08",
-    "nav": 100.5585,
-    "xeon": 101.069,
-    "vagf": 98.7354,
-    "xgiu": 101.9624,
+    "nav": 100.4456,
+    "xeon": 101.063,
+    "vagf": 98.8407,
+    "xgiu": 101.8786,
     "prices": {
-      "XEON.MI": 151.014,
-      "PJS1.MI": 97.224,
-      "XGIU.MI": 23.121,
-      "STHY.MI": 82.68,
-      "IEMB.MI": 80.32,
-      "EMLI.MI": 57.95,
-      "EUHI.MI": 9.067
+      "XEON.MI": 151.0051,
+      "PJS1.MI": 97.232,
+      "XGIU.MI": 23.102,
+      "STHY.MI": 82.34,
+      "IEMB.MI": 80.02,
+      "EMLI.MI": 57.82,
+      "EUHI.MI": 9.068
     },
     "bench_px": {
-      "VAGF.MI": 23.434999465942383,
-      "XEON.MI": 151.014,
-      "XGIU.MI": 23.121
+      "VAGF.MI": 23.459999084472656,
+      "XEON.MI": 151.0051,
+      "XGIU.MI": 23.102
     },
     "weights": {
-      "XEON.MI": 25,
+      "XEON.MI": 24,
       "PJS1.MI": 20,
-      "XGIU.MI": 17,
+      "XGIU.MI": 18,
       "STHY.MI": 10,
       "IEMB.MI": 10,
       "EMLI.MI": 9,
       "EUHI.MI": 9
     },
-    "ret_port": 0.0,
-    "ret_xeon": 0.0,
-    "ret_vagf": 0.0,
-    "ret_xgiu": 0.0
+    "ret_port": -0.1122,
+    "ret_xeon": -0.0059,
+    "ret_vagf": 0.1067,
+    "ret_xgiu": -0.0822
   }
 ]
