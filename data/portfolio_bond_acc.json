@@ -11,8 +11,8 @@
         "TIGHTENING": 27,
         "GEO_SHOCK": 35
       },
-      "rebalance": "REBALANCE",
-      "rebalance_reason": "Deviazione massima 12% su EUNQ.DE · XGIU in · EUNQ.DE out",
+      "rebalance": "HOLD",
+      "rebalance_reason": "Portafoglio stabile (dev max 0.0%)",
       "portfolio": [
         {
           "ticker": "XEON",
@@ -58,8 +58,8 @@
           "risk_factor": 0.6,
           "currency": "USD",
           "weight": 16,
-          "weight_prev": 15,
-          "weight_delta": 1,
+          "weight_prev": 16,
+          "weight_delta": 0,
           "macro_score": 78,
           "momentum_score": 100,
           "final_score": 86,
@@ -615,8 +615,8 @@
           "risk_factor": 0.7,
           "currency": "EUR",
           "weight": 11,
-          "weight_prev": 0,
-          "weight_delta": 11,
+          "weight_prev": 11,
+          "weight_delta": 0,
           "macro_score": 78,
           "momentum_score": 51,
           "final_score": 69,
@@ -2623,7 +2623,7 @@
         "CORP_IG": 9,
         "CASH": 27
       },
-      "generated_at": "2026-12-09T00:28:59.289928+00:00"
+      "generated_at": "2026-12-09T01:59:01.306919+00:00"
     },
     {
       "date": "2026-12-08",
