@@ -2499,19 +2499,6 @@
           "exclusion_reason": "Max 4 Govt IG raggiunto"
         },
         {
-          "ticker": "OM3J.MU",
-          "ticker_full": "OM3J.MU",
-          "name": "PIMCO US HY Acc (gettex)",
-          "cat": "HY_USD",
-          "currency": "EUR",
-          "macro_score": 8,
-          "momentum_score": 64,
-          "final_score": 28,
-          "ret_4w": 1.42,
-          "ret_12w": 4.56,
-          "exclusion_reason": "Score insufficiente"
-        },
-        {
           "ticker": "EMSA",
           "ticker_full": "EMSA.MI",
           "name": "iShares JP Morgan Adv USD EM",
@@ -2522,6 +2509,19 @@
           "final_score": 27,
           "ret_4w": 0.98,
           "ret_12w": 4.32,
+          "exclusion_reason": "Score insufficiente"
+        },
+        {
+          "ticker": "OM3J.MU",
+          "ticker_full": "OM3J.MU",
+          "name": "PIMCO US HY Acc (gettex)",
+          "cat": "HY_USD",
+          "currency": "EUR",
+          "macro_score": 8,
+          "momentum_score": 59,
+          "final_score": 26,
+          "ret_4w": 1.0,
+          "ret_12w": 4.46,
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
         },
         {
@@ -2583,7 +2583,7 @@
         "CORP_IG": 9,
         "CASH": 25
       },
-      "generated_at": "2026-12-11T02:59:51.119775+00:00"
+      "generated_at": "2026-12-11T06:54:00.804604+00:00"
     },
     {
       "date": "2026-12-10",
