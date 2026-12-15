@@ -12,7 +12,7 @@
         "GEO_SHOCK": 40
       },
       "rebalance": "HOLD",
-      "rebalance_reason": "Portafoglio stabile (dev max 3.0%)",
+      "rebalance_reason": "Portafoglio stabile (dev max 0.0%)",
       "portfolio": [
         {
           "ticker": "XEON",
@@ -22,8 +22,8 @@
           "risk_factor": 0.0,
           "currency": "EUR",
           "weight": 29,
-          "weight_prev": 26,
-          "weight_delta": 3,
+          "weight_prev": 29,
+          "weight_delta": 0,
           "macro_score": 50,
           "momentum_score": 50,
           "final_score": 50,
@@ -40,8 +40,8 @@
           "risk_factor": 0.4,
           "currency": "USD",
           "weight": 17,
-          "weight_prev": 19,
-          "weight_delta": -2,
+          "weight_prev": 17,
+          "weight_delta": 0,
           "macro_score": 81,
           "momentum_score": 50,
           "final_score": 70,
@@ -1244,8 +1244,8 @@
           "risk_factor": 0.7,
           "currency": "USD",
           "weight": 10,
-          "weight_prev": 11,
-          "weight_delta": -1,
+          "weight_prev": 10,
+          "weight_delta": 0,
           "macro_score": 81,
           "momentum_score": 50,
           "final_score": 70,
@@ -2510,6 +2510,19 @@
           "exclusion_reason": "Score insufficiente"
         },
         {
+          "ticker": "OM3J.MU",
+          "ticker_full": "OM3J.MU",
+          "name": "PIMCO US HY Acc (gettex)",
+          "cat": "HY_USD",
+          "currency": "EUR",
+          "macro_score": 11,
+          "momentum_score": 59,
+          "final_score": 28,
+          "ret_4w": 1.61,
+          "ret_12w": 5.26,
+          "exclusion_reason": "Score insufficiente (max 7 posizioni)"
+        },
+        {
           "ticker": "AYE8",
           "ticker_full": "AYE8.DE",
           "name": "iShares JP Morgan EM CHF Hed",
@@ -2549,19 +2562,6 @@
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
         },
         {
-          "ticker": "OM3J.MU",
-          "ticker_full": "OM3J.MU",
-          "name": "PIMCO US HY Acc (gettex)",
-          "cat": "HY_USD",
-          "currency": "EUR",
-          "macro_score": 11,
-          "momentum_score": 48,
-          "final_score": 24,
-          "ret_4w": 1.25,
-          "ret_12w": 4.3,
-          "exclusion_reason": "Score insufficiente (max 7 posizioni)"
-        },
-        {
           "ticker": "EUHA",
           "ticker_full": "EUHA.MI",
           "name": "PIMCO Adv Euro ST HY Acc",
@@ -2581,7 +2581,7 @@
         "CORP_IG": 9,
         "CASH": 29
       },
-      "generated_at": "2026-12-15T03:38:26.834134+00:00"
+      "generated_at": "2026-12-15T07:15:50.440675+00:00"
     },
     {
       "date": "2026-12-12",
