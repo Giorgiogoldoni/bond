@@ -3,17 +3,18 @@
     {
       "date": "2026-12-16",
       "regime": "GEO_SHOCK",
-      "regime_prob": 41,
+      "regime_prob": 39,
       "regime_probs": {
-        "REFLAZIONE": 10,
-        "STAGFLAZIONE": 5,
-        "DISINFLAZIONE": 28,
-        "ZIRP": 5,
-        "TIGHTENING": 11,
-        "GEO_SHOCK": 41
+        "GOLDILOCKS": 6,
+        "REFLAZIONE": 6,
+        "DISINFLAZIONE": 24,
+        "ZIRP": 6,
+        "TIGHTENING": 8,
+        "GEO_SHOCK": 39,
+        "EUFORIA": 11
       },
       "rebalance": "HOLD",
-      "rebalance_reason": "Portafoglio stabile (dev max 0.0%)",
+      "rebalance_reason": "Portafoglio stabile (dev max 1.0%)",
       "portfolio": [
         {
           "ticker": "XEON",
@@ -22,9 +23,9 @@
           "cat": "CASH",
           "risk_factor": 0.0,
           "currency": "EUR",
-          "weight": 30,
+          "weight": 29,
           "weight_prev": 30,
-          "weight_delta": 0,
+          "weight_delta": -1,
           "macro_score": 50,
           "momentum_score": 50,
           "final_score": 50,
@@ -43,9 +44,9 @@
           "weight": 17,
           "weight_prev": 17,
           "weight_delta": 0,
-          "macro_score": 77,
+          "macro_score": 74,
           "momentum_score": 50,
-          "final_score": 68,
+          "final_score": 66,
           "price": null,
           "ret_4w": 0,
           "ret_12w": 0,
@@ -58,18 +59,17 @@
           "cat": "GOVT_IG",
           "risk_factor": 0.6,
           "currency": "USD",
-          "weight": 14,
+          "weight": 15,
           "weight_prev": 14,
-          "weight_delta": 0,
-          "macro_score": 77,
+          "weight_delta": 1,
+          "macro_score": 74,
           "momentum_score": 100,
-          "final_score": 85,
-          "price": 133.26,
-          "ret_4w": 3.9,
-          "ret_12w": 8.52,
+          "final_score": 83,
+          "price": 133.35,
+          "ret_4w": 3.77,
+          "ret_12w": 8.33,
           "chart": {
             "dates": [
-              "2026-06-30",
               "2026-07-01",
               "2026-07-02",
               "2026-07-03",
@@ -188,10 +188,10 @@
               "2026-12-09",
               "2026-12-10",
               "2026-12-11",
-              "2026-12-14"
+              "2026-12-14",
+              "2026-12-15"
             ],
             "close": [
-              125.45,
               125.7,
               125.12,
               125.16,
@@ -310,10 +310,10 @@
               130.99,
               132.28,
               132.67,
-              133.26
+              133.26,
+              133.35
             ],
             "kama": [
-              124.43,
               124.43,
               124.43,
               124.4612,
@@ -432,10 +432,10 @@
               130.4231,
               130.6465,
               130.9784,
-              131.3577
+              131.3577,
+              131.8919
             ],
             "sar": [
-              124.1495,
               124.3016,
               124.4415,
               124.5701,
@@ -554,7 +554,8 @@
               130.5311,
               130.6557,
               130.9481,
-              131.2925
+              131.2925,
+              131.686
             ],
             "signals": [
               {
@@ -594,15 +595,14 @@
           "weight": 11,
           "weight_prev": 11,
           "weight_delta": 0,
-          "macro_score": 77,
-          "momentum_score": 63,
-          "final_score": 72,
-          "price": 23.431,
-          "ret_4w": 2.98,
-          "ret_12w": 4.79,
+          "macro_score": 74,
+          "momentum_score": 62,
+          "final_score": 70,
+          "price": 23.409,
+          "ret_4w": 2.99,
+          "ret_12w": 4.62,
           "chart": {
             "dates": [
-              "2026-06-30",
               "2026-07-01",
               "2026-07-02",
               "2026-07-03",
@@ -721,10 +721,10 @@
               "2026-12-09",
               "2026-12-10",
               "2026-12-11",
-              "2026-12-14"
+              "2026-12-14",
+              "2026-12-15"
             ],
             "close": [
-              22.7,
               22.748,
               22.668,
               22.623,
@@ -843,10 +843,10 @@
               23.18,
               23.331,
               23.363,
-              23.431
+              23.431,
+              23.409
             ],
             "kama": [
-              22.549,
               22.549,
               22.549,
               22.5507,
@@ -965,10 +965,10 @@
               22.957,
               23.0025,
               23.0483,
-              23.0957
+              23.0957,
+              23.1696
             ],
             "sar": [
-              22.4965,
               22.5247,
               22.5501,
               22.573,
@@ -1087,7 +1087,8 @@
               22.8969,
               22.9254,
               22.974,
-              23.0285
+              23.0285,
+              23.0929
             ],
             "signals": [
               {
@@ -1211,9 +1212,9 @@
           "weight": 10,
           "weight_prev": 10,
           "weight_delta": 0,
-          "macro_score": 77,
+          "macro_score": 74,
           "momentum_score": 50,
-          "final_score": 68,
+          "final_score": 66,
           "price": null,
           "ret_4w": 0,
           "ret_12w": 0,
@@ -1229,15 +1230,14 @@
           "weight": 9,
           "weight_prev": 9,
           "weight_delta": 0,
-          "macro_score": 51,
-          "momentum_score": 26,
+          "macro_score": 52,
+          "momentum_score": 23,
           "final_score": 42,
-          "price": 4.9255,
-          "ret_4w": 1.55,
+          "price": 4.9205,
+          "ret_4w": 1.39,
           "ret_12w": 1.64,
           "chart": {
             "dates": [
-              "2026-06-30",
               "2026-07-01",
               "2026-07-02",
               "2026-07-03",
@@ -1356,10 +1356,10 @@
               "2026-12-09",
               "2026-12-10",
               "2026-12-11",
-              "2026-12-14"
+              "2026-12-14",
+              "2026-12-15"
             ],
             "close": [
-              4.9475,
               4.938,
               4.935,
               4.9275,
@@ -1478,10 +1478,10 @@
               4.9025,
               4.9035,
               4.92,
-              4.9255
+              4.9255,
+              4.9205
             ],
             "kama": [
-              4.9255,
               4.9255,
               4.9255,
               4.9255,
@@ -1600,10 +1600,10 @@
               4.883,
               4.8832,
               4.887,
-              4.8912
+              4.8912,
+              4.9004
             ],
             "sar": [
-              4.9021,
               4.9081,
               4.9133,
               4.9179,
@@ -1722,7 +1722,8 @@
               4.8757,
               4.8773,
               4.8794,
-              4.8835
+              4.8835,
+              4.8885
             ],
             "signals": [
               {
@@ -1834,15 +1835,14 @@
           "weight": 9,
           "weight_prev": 9,
           "weight_delta": 0,
-          "macro_score": 23,
-          "momentum_score": 69,
-          "final_score": 39,
-          "price": 5.413,
-          "ret_4w": 2.93,
-          "ret_12w": 5.62,
+          "macro_score": 26,
+          "momentum_score": 66,
+          "final_score": 40,
+          "price": 5.405,
+          "ret_4w": 2.83,
+          "ret_12w": 5.26,
           "chart": {
             "dates": [
-              "2026-06-30",
               "2026-07-01",
               "2026-07-02",
               "2026-07-03",
@@ -1961,10 +1961,10 @@
               "2026-12-09",
               "2026-12-10",
               "2026-12-11",
-              "2026-12-14"
+              "2026-12-14",
+              "2026-12-15"
             ],
             "close": [
-              5.245,
               5.244,
               5.23,
               5.224,
@@ -2083,10 +2083,10 @@
               5.341,
               5.384,
               5.408,
-              5.413
+              5.413,
+              5.405
             ],
             "kama": [
-              5.201,
               5.201,
               5.201,
               5.2018,
@@ -2205,10 +2205,10 @@
               5.3071,
               5.3147,
               5.3312,
-              5.3436
+              5.3436,
+              5.3598
             ],
             "sar": [
-              5.1792,
               5.1844,
               5.1894,
               5.194,
@@ -2327,7 +2327,8 @@
               5.3194,
               5.32,
               5.3225,
-              5.3277
+              5.3277,
+              5.3345
             ],
             "signals": [
               {
@@ -2413,9 +2414,9 @@
           "name": "iShares Spain Govt USD Hed",
           "cat": "GOVT_IG",
           "currency": "USD",
-          "macro_score": 77,
+          "macro_score": 74,
           "momentum_score": 50,
-          "final_score": 68,
+          "final_score": 66,
           "ret_4w": 0,
           "ret_12w": 0,
           "exclusion_reason": "Max 4 Govt IG raggiunto"
@@ -2426,11 +2427,11 @@
           "name": "iShares UK Gilts EUR Hed Acc",
           "cat": "GOVT_IG",
           "currency": "EUR",
-          "macro_score": 77,
-          "momentum_score": 41,
+          "macro_score": 74,
+          "momentum_score": 44,
           "final_score": 64,
-          "ret_4w": 2.68,
-          "ret_12w": 2.37,
+          "ret_4w": 2.9,
+          "ret_12w": 2.67,
           "exclusion_reason": "Max 4 Govt IG raggiunto"
         },
         {
@@ -2439,11 +2440,11 @@
           "name": "PIMCO Adv Euro Govt Bond Acc",
           "cat": "GOVT_IG",
           "currency": "EUR",
-          "macro_score": 77,
-          "momentum_score": 19,
-          "final_score": 57,
-          "ret_4w": 1.61,
-          "ret_12w": 0.75,
+          "macro_score": 74,
+          "momentum_score": 28,
+          "final_score": 58,
+          "ret_4w": 1.7,
+          "ret_12w": 1.92,
           "exclusion_reason": "Max 4 Govt IG raggiunto"
         },
         {
@@ -2452,11 +2453,11 @@
           "name": "iShares Euro Govt 3-7Y",
           "cat": "GOVT_IG",
           "currency": "EUR",
-          "macro_score": 77,
-          "momentum_score": 14,
-          "final_score": 55,
-          "ret_4w": 0.66,
-          "ret_12w": 1.11,
+          "macro_score": 74,
+          "momentum_score": 12,
+          "final_score": 52,
+          "ret_4w": 0.65,
+          "ret_12w": 1.14,
           "exclusion_reason": "Max 4 Govt IG raggiunto"
         },
         {
@@ -2465,11 +2466,11 @@
           "name": "PIMCO Euro Short Maturity Acc",
           "cat": "GOVT_IG",
           "currency": "EUR",
-          "macro_score": 77,
-          "momentum_score": 8,
-          "final_score": 53,
-          "ret_4w": 0.32,
-          "ret_12w": 0.6,
+          "macro_score": 74,
+          "momentum_score": 5,
+          "final_score": 50,
+          "ret_4w": 0.31,
+          "ret_12w": 0.56,
           "exclusion_reason": "Max 4 Govt IG raggiunto"
         },
         {
@@ -2478,9 +2479,9 @@
           "name": "iShares Govt Bond",
           "cat": "GOVT_IG",
           "currency": "EUR",
-          "macro_score": 77,
-          "momentum_score": 7,
-          "final_score": 53,
+          "macro_score": 74,
+          "momentum_score": 4,
+          "final_score": 50,
           "ret_4w": 0.62,
           "ret_12w": 0.2,
           "exclusion_reason": "Max 4 Govt IG raggiunto"
@@ -2491,11 +2492,11 @@
           "name": "iShares JP Morgan Adv USD EM",
           "cat": "EM_BOND",
           "currency": "USD",
-          "macro_score": 15,
-          "momentum_score": 55,
-          "final_score": 29,
-          "ret_4w": 2.15,
-          "ret_12w": 4.66,
+          "macro_score": 17,
+          "momentum_score": 56,
+          "final_score": 31,
+          "ret_4w": 2.7,
+          "ret_12w": 4.18,
           "exclusion_reason": "Score insufficiente"
         },
         {
@@ -2504,24 +2505,11 @@
           "name": "iShares JP Morgan EM CHF Hed",
           "cat": "EM_BOND",
           "currency": "CHF",
-          "macro_score": 15,
+          "macro_score": 17,
           "momentum_score": 50,
-          "final_score": 27,
+          "final_score": 29,
           "ret_4w": 0,
           "ret_12w": 0,
-          "exclusion_reason": "Score insufficiente (max 7 posizioni)"
-        },
-        {
-          "ticker": "EMLB",
-          "ticker_full": "EMLB.MI",
-          "name": "PIMCO Adv EM Local Bond Acc",
-          "cat": "EM_BOND",
-          "currency": "USD",
-          "macro_score": 15,
-          "momentum_score": 43,
-          "final_score": 25,
-          "ret_4w": 2.03,
-          "ret_12w": 3.23,
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
         },
         {
@@ -2530,11 +2518,24 @@
           "name": "iShares Core EUR Corporate Acc",
           "cat": "CORP_IG",
           "currency": "EUR",
-          "macro_score": 23,
-          "momentum_score": 20,
-          "final_score": 22,
-          "ret_4w": 1.03,
-          "ret_12w": 1.47,
+          "macro_score": 26,
+          "momentum_score": 21,
+          "final_score": 24,
+          "ret_4w": 1.22,
+          "ret_12w": 1.56,
+          "exclusion_reason": "Score insufficiente (max 7 posizioni)"
+        },
+        {
+          "ticker": "EMLB",
+          "ticker_full": "EMLB.MI",
+          "name": "PIMCO Adv EM Local Bond Acc",
+          "cat": "EM_BOND",
+          "currency": "USD",
+          "macro_score": 17,
+          "momentum_score": 36,
+          "final_score": 24,
+          "ret_4w": 1.83,
+          "ret_12w": 2.79,
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
         },
         {
@@ -2543,9 +2544,9 @@
           "name": "PIMCO US HY Acc (gettex)",
           "cat": "HY_USD",
           "currency": "EUR",
-          "macro_score": 11,
-          "momentum_score": 39,
-          "final_score": 21,
+          "macro_score": 13,
+          "momentum_score": 38,
+          "final_score": 22,
           "ret_4w": 0.93,
           "ret_12w": 3.94,
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
@@ -2556,21 +2557,21 @@
           "name": "PIMCO Adv Euro ST HY Acc",
           "cat": "HY_EUR",
           "currency": "EUR",
-          "macro_score": 10,
+          "macro_score": 12,
           "momentum_score": 0,
-          "final_score": 6,
-          "ret_4w": 0.21,
-          "ret_12w": -0.24,
+          "final_score": 8,
+          "ret_4w": 0.75,
+          "ret_12w": -0.4,
           "exclusion_reason": "Score insufficiente (max 7 posizioni)"
         }
       ],
       "macro_breakdown": {
-        "GOVT_IG": 52,
+        "GOVT_IG": 53,
         "AGGREGATE": 9,
         "CORP_IG": 9,
-        "CASH": 30
+        "CASH": 29
       },
-      "generated_at": "2026-12-16T07:44:57.854357+00:00"
+      "generated_at": "2026-12-16T17:58:21.471877+00:00"
     },
     {
       "date": "2026-12-15",
