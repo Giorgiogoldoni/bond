@@ -14,7 +14,7 @@
         "EUFORIA": 9
       },
       "rebalance": "HOLD",
-      "rebalance_reason": "Portafoglio stabile (dev max 1.0%)",
+      "rebalance_reason": "Portafoglio stabile (dev max 0.0%)",
       "portfolio": [
         {
           "ticker": "XEON",
@@ -24,8 +24,8 @@
           "risk_factor": 0.0,
           "currency": "EUR",
           "weight": 28,
-          "weight_prev": 29,
-          "weight_delta": -1,
+          "weight_prev": 28,
+          "weight_delta": 0,
           "macro_score": 50,
           "momentum_score": 50,
           "final_score": 50,
@@ -42,8 +42,8 @@
           "risk_factor": 0.4,
           "currency": "USD",
           "weight": 18,
-          "weight_prev": 17,
-          "weight_delta": 1,
+          "weight_prev": 18,
+          "weight_delta": 0,
           "macro_score": 71,
           "momentum_score": 50,
           "final_score": 64,
@@ -2571,7 +2571,7 @@
         "CORP_IG": 9,
         "CASH": 28
       },
-      "generated_at": "2026-12-16T21:59:38.962213+00:00"
+      "generated_at": "2026-12-16T23:09:50.683070+00:00"
     },
     {
       "date": "2026-12-15",
