@@ -7635,8 +7635,8 @@
     "xgiu": 103.2325,
     "prices": {
       "XEON.MI": 151.1125,
-      "PJS1.MI": 97.311,
       "XGIU.MI": 23.409,
+      "PJS1.MI": 97.311,
       "STHY.MI": 83.02,
       "IEMB.MI": 80.76,
       "EMLI.MI": 58.47,
@@ -7648,12 +7648,12 @@
       "XGIU.MI": 23.409
     },
     "weights": {
-      "XEON.MI": 25,
+      "XEON.MI": 23,
+      "XGIU.MI": 19,
       "PJS1.MI": 19,
-      "XGIU.MI": 18,
       "STHY.MI": 10,
       "IEMB.MI": 10,
-      "EMLI.MI": 9,
+      "EMLI.MI": 10,
       "EUHI.MI": 9
     },
     "ret_port": 0.0,
