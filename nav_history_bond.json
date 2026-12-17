@@ -7682,17 +7682,17 @@
       "XGIU.MI": 23.521
     },
     "weights": {
-      "XEON.MI": 23,
+      "XEON.MI": 24,
       "XGIU.MI": 19,
-      "PJS1.MI": 19,
+      "PJS1.MI": 18,
       "IEMB.MI": 10,
       "STHY.MI": 10,
       "EMLI.MI": 10,
       "EUHI.MI": 9
     },
-    "ret_port": 0.2918,
-    "ret_xeon": 0.0263,
-    "ret_vagf": -0.1481,
-    "ret_xgiu": 0.4784
+    "ret_port": 0.0,
+    "ret_xeon": 0.0,
+    "ret_vagf": 0.0,
+    "ret_xgiu": 0.0
   }
 ]
