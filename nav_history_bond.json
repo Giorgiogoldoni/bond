@@ -7663,18 +7663,18 @@
   },
   {
     "date": "2026-12-17",
-    "nav": 101.2943,
+    "nav": 101.2144,
     "xeon": 101.1615,
     "vagf": 99.3884,
     "xgiu": 103.7264,
     "prices": {
       "XEON.MI": 151.1523,
       "XGIU.MI": 23.521,
-      "PJS1.MI": 97.36,
+      "PJS1.MI": 97.1177,
       "IEMB.MI": 81.39,
       "STHY.MI": 83.47,
       "EMLI.MI": 58.78,
-      "EUHI.MI": 9.06
+      "EUHI.MI": 9.0257
     },
     "bench_px": {
       "VAGF.MI": 23.59000015258789,
@@ -7690,7 +7690,7 @@
       "EMLI.MI": 10,
       "EUHI.MI": 9
     },
-    "ret_port": 0.0,
+    "ret_port": -0.0789,
     "ret_xeon": 0.0,
     "ret_vagf": 0.0,
     "ret_xgiu": 0.0
