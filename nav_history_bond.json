@@ -7717,11 +7717,11 @@
     },
     "weights": {
       "XEON.MI": 25,
-      "XGIU.MI": 18,
+      "XGIU.MI": 19,
       "PJS1.MI": 18,
       "IEMB.MI": 10,
       "STHY.MI": 10,
-      "EMLI.MI": 10,
+      "EMLI.MI": 9,
       "EUHI.MI": 9
     },
     "ret_port": 0.0,
