@@ -7826,9 +7826,9 @@
       "EMLI.MI": 9,
       "EUHI.MI": 9
     },
-    "ret_port": 0.1757,
-    "ret_xeon": 0.0345,
-    "ret_vagf": -0.2977,
-    "ret_xgiu": 0.321
+    "ret_port": 0.0,
+    "ret_xeon": 0.0,
+    "ret_vagf": 0.0,
+    "ret_xgiu": 0.0
   }
 ]
