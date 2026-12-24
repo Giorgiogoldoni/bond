@@ -7842,8 +7842,8 @@
       "XGIU.MI": 23.442,
       "PJS1.MI": 97.16,
       "IEMB.MI": 81.35,
-      "STHY.MI": 83.64,
       "EMLI.MI": 58.69,
+      "STHY.MI": 83.64,
       "EUHI.MI": 9.076
     },
     "bench_px": {
@@ -7852,17 +7852,17 @@
       "XGIU.MI": 23.442
     },
     "weights": {
-      "XEON.MI": 27,
-      "XGIU.MI": 18,
-      "PJS1.MI": 17,
+      "XEON.MI": 30,
+      "XGIU.MI": 16,
+      "PJS1.MI": 16,
       "IEMB.MI": 10,
-      "STHY.MI": 10,
-      "EMLI.MI": 9,
+      "EMLI.MI": 10,
+      "STHY.MI": 9,
       "EUHI.MI": 9
     },
-    "ret_port": 0.1461,
-    "ret_xeon": 0.0331,
-    "ret_vagf": -0.064,
+    "ret_port": 0.0,
+    "ret_xeon": 0.0,
+    "ret_vagf": 0.0,
     "ret_xgiu": 0.0
   }
 ]
