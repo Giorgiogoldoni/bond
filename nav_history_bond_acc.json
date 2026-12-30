@@ -7513,17 +7513,17 @@
       "XGIU.MI": 23.448
     },
     "weights": {
-      "XEON.MI": 30,
-      "IS0F.DE": 17,
-      "CSBGU7.MI": 14,
+      "XEON.MI": 28,
+      "IS0F.DE": 18,
+      "CSBGU7.MI": 15,
       "XGIU.MI": 11,
       "EDMA.DE": 10,
       "EMSA.MI": 9,
       "CRPA.MI": 9
     },
-    "ret_port": 0.0661,
+    "ret_port": 0.0,
     "ret_xeon": 0.0,
-    "ret_vagf": 0.0854,
-    "ret_xgiu": 0.2094
+    "ret_vagf": 0.0,
+    "ret_xgiu": 0.0
   }
 ]
