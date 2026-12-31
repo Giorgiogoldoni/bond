@@ -8030,9 +8030,9 @@
       "EMLI.MI": 10,
       "EUHI.MI": 9
     },
-    "ret_port": 0.1929,
-    "ret_xeon": 0.0533,
-    "ret_vagf": -0.0853,
-    "ret_xgiu": 0.1237
+    "ret_port": 0.0,
+    "ret_xeon": 0.0,
+    "ret_vagf": 0.0,
+    "ret_xgiu": 0.0
   }
 ]
