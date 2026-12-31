@@ -7525,5 +7525,35 @@
     "ret_xeon": 0.0,
     "ret_vagf": 0.0,
     "ret_xgiu": 0.0
+  },
+  {
+    "date": "2026-12-31",
+    "nav": 101.8236,
+    "xeon": 100.0,
+    "vagf": 98.6721,
+    "xgiu": 103.5324,
+    "prices": {
+      "CSBGU7.MI": 134.48,
+      "XGIU.MI": 23.477,
+      "CRPA.MI": 5.446,
+      "EMSA.MI": 5.815
+    },
+    "bench_px": {
+      "VAGF.MI": 23.420000076293945,
+      "XGIU.MI": 23.477
+    },
+    "weights": {
+      "XEON.MI": 30,
+      "IS0F.DE": 17,
+      "CSBGU7.MI": 14,
+      "XGIU.MI": 11,
+      "EDMA.DE": 10,
+      "CRPA.MI": 9,
+      "EMSA.MI": 9
+    },
+    "ret_port": 0.1331,
+    "ret_xeon": 0.0,
+    "ret_vagf": -0.0853,
+    "ret_xgiu": 0.1237
   }
 ]
