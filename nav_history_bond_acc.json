@@ -7545,9 +7545,9 @@
     "weights": {
       "XEON.MI": 30,
       "IS0F.DE": 17,
-      "CSBGU7.MI": 14,
+      "CSBGU7.MI": 15,
       "XGIU.MI": 11,
-      "EDMA.DE": 10,
+      "EDMA.DE": 9,
       "CRPA.MI": 9,
       "EMSA.MI": 9
     },
